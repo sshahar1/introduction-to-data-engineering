@@ -37,7 +37,7 @@
 - `.husky/pre-commit` - Pre-commit hook running prettier
 
 ### Key Dependencies
-- **astro**: ^7.4.2 (static site generator; includes Markdown, image optimisation via sharp, and view transitions)
+- **astro**: ^7.5.2 (static site generator; includes Markdown, image optimisation via sharp, and view transitions)
 - **prettier**: ^3.3.3 with **prettier-plugin-astro**: ^1.1.2 (code formatting)
 - **husky**: ^9.1.6 (git hooks)
 - **eslint**: ^9.26.0 and **typescript**: ^4.0.0 (installed but not configured or run)

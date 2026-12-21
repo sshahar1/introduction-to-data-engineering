@@ -539,7 +539,7 @@ behaving the same, keeps Netlify hosting, and cuts maintenance.
 ### Decision
 
 **Decision:**
-The deck is built with Astro (currently 7.4.x) as a purely static site, with no SSR and no
+The deck is built with Astro (currently 7.5.x) as a purely static site, with no SSR and no
 adapter:
 - A custom content loader (`src/content.config.js`) reads `src/slides/*.md` in sorted path
   order, splits each file at thematic breaks, and renders each chunk with Astro's Markdown
